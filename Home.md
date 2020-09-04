@@ -10,5 +10,6 @@
 * eShopOnWeb Guia para iniciante **Desenvolvido pela microsoft**: ( [dotnet-architecture - eShopOnWeb )](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Getting-Started-for-Beginners )
 * Youtube: ( [Tour of Microsoft's Reference ASP NET Core App eShopOnWeb](https://www.youtube.com/watch?v=rSpF1s8wcyA) )
 * Documentos: ( [Arquiteturas comuns de aplicativo Web](https://docs.microsoft.com/pt-br/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures) )
+* Clean Architecture By Ardalis: ( [Ardalis clean architecture](https://github.com/ardalis/CleanArchitecture) )
 
 
